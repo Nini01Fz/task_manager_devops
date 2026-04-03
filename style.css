@@ -1,0 +1,177 @@
+body {
+    background: linear-gradient(to right, #9ab7ff, #91e0ed);
+    font-family: Arial, sans-serif;
+    margin: 0;
+
+}
+/* HEADER */
+.main-header {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+}
+
+/* زيد هاد padding */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 10px 30px; /* 👈 هذا هو الحل */
+}
+.container {
+    margin-top: 120px;
+}
+/* NAV */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+/* links */
+/* NAV LINKS */
+.nav-links a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+/* container */
+.container {
+    width: 450px;
+    margin: 100px auto; 
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+/* titre */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* bouton principal */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #9ab7ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #6f95ff;
+}
+
+/* tasks */
+.task {
+    background: #f9f9f9;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* links */
+.task a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+}
+
+.task a:hover {
+    text-decoration: underline;
+}
+
+/* inputs */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* button */
+button {
+    padding: 10px 20px;
+    background-color: #9ab7ff;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #6f95ff;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* title */
+.task-title {
+    font-weight: bold;
+}
+
+/* actions (buttons container) */
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* buttons */
+.btn-action {
+    padding: 6px 12px;
+    background-color: #6f95ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+/* hover */
+.btn-action:hover {
+    background-color: #4f75e0;
+}
+
+/* delete button */
+.delete {
+    background-color: #ff4d4d;
+}
+
+.delete:hover {
+    background-color: #cc0000;
+}
+/* FOOTER */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.167);
+    color: white;
+    font-size: 14px;
+}
